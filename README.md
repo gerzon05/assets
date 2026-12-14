@@ -9,7 +9,7 @@ Inspirations. Assets. Utilities.
 - [Roadmaps](#roadmaps)
 
 ## Repos
-- [Lang-agents-skills] (https://github.com/affaan-m/ECC)
+- [Lang-agents-skills](https://github.com/affaan-m/ECC)
 
 ## Front-End Development
 
